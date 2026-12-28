@@ -1,0 +1,8 @@
+{
+  "name": "afk",
+  "description": "AFK, the AI Founder Kit, by @nigel.afk",
+  "owner": { "name": "Nigel Yong" },
+  "plugins": [
+    { "name": "afk", "source": "./", "description": "AFK, the AI Founder Kit: from idea to away from your desk job, one step at a time" }
+  ]
+}
