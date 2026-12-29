@@ -1,7 +1,7 @@
 {
   "name": "afk",
   "description": "AFK, the AI Founder Kit: from idea to away from your desk job, one step at a time",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "Nigel Yong" },
   "license": "MIT"
 }

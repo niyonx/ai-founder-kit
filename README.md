@@ -49,7 +49,7 @@ Next: send the offer to the 4 who replied
 | **1. Start** | `afk-idea` *(planned)* | 3 ideas from your own job and life | |
 | | `afk-check` | Test it, change it or drop it, and a plan for the week | |
 | | `afk-first` | An offer with a price, the messages, a plan for the week and the sheet to do the job by hand | 3 real people paid you |
-| **2. Build** | `afk-build` *(planned)* | The smallest version worth paying for | |
+| **2. Build** | `afk-build` | The smallest version worth paying for | |
 | | `afk-price` *(planned)* | A price and a way to get paid | One customer uses it without your help |
 | **3. Get customers** | `afk-found` *(planned)* | A plan to show up on Google and ChatGPT | |
 | | `afk-post` *(planned)* | A week of posts from one idea | |
@@ -57,7 +57,7 @@ Next: send the offer to the 4 who replied
 | **4. Run it** | `afk-money` *(planned)* | What you really keep each month | You know your monthly profit |
 | **5. Leave** | `afk-quit` *(planned)* | Your number, and your rule for leaving | You hit your number |
 
-`afk`, `afk-check` and `afk-first` are built and still being tested. Until a planned skill is ready, `/afk` helps with that step itself, in a lighter way.
+`afk`, `afk-check`, `afk-first` and `afk-build` are built and still being tested. Until a planned skill is ready, `/afk` helps with that step itself, in a lighter way.
 
 Your progress is kept in one file, `afk.md`, in your own folder, so each step knows what the last one found. It will hold names of people you talked to, so keep it private.
 
