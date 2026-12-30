@@ -2,7 +2,7 @@
 
 **Don't ask 100 fake buyers. Get 3 real ones.**
 
-Free skills for Claude Code that take you from idea to away from your desk job, one step at a time. Made by [@nigel.afk](https://www.instagram.com/nigel.afk/), who quit as a software architect in March 2026 to live off his own apps.
+Free skills for Claude Code that take you from idea to away from your desk job with your own app or website, one step at a time. Made by [@nigel.afk](https://www.instagram.com/nigel.afk/), who quit as a software architect in March 2026 to live off his own apps.
 
 ## Install
 
@@ -46,18 +46,19 @@ Next: send the offer to the 4 who replied
 
 | Stage | Skill | What you get | You move on when |
 |---|---|---|---|
-| **1. Start** | `afk-idea` *(planned)* | 3 ideas from your own job and life | |
+| **1. Start** | `afk-idea` | An app or website worth building, from your own job and life | |
 | | `afk-check` | Test it, change it or drop it, and a plan for the week | |
-| | `afk-first` | An offer with a price, the messages, a plan for the week and the sheet to do the job by hand | 3 real people paid you |
+| | `afk` | Your first paying users: who to ask, one offer and the messages | 3 real people paid you |
 | **2. Build** | `afk-build` | The smallest version worth paying for | |
-| | `afk-price` *(planned)* | A price and a way to get paid | One customer uses it without your help |
-| **3. Get customers** | `afk-found` *(planned)* | A plan to show up on Google and ChatGPT | |
-| | `afk-post` *(planned)* | A week of posts from one idea | |
-| | `afk-edit` *(planned)* | Your videos, edited | New strangers find you every week |
-| **4. Run it** | `afk-money` *(planned)* | What you really keep each month | You know your monthly profit |
-| **5. Leave** | `afk-quit` *(planned)* | Your number, and your rule for leaving | You hit your number |
+| | `afk-price` | A price, what's free and what's paid, and a way to get paid | One customer uses it without your help |
+| **3. Get customers** | `afk-found` | A plan to show up on Google and ChatGPT | |
+| | `afk-post` | A week of posts and short videos about your app | New strangers find you every week |
+| **4. Run it** | `afk-money` | What you really keep each month, and where it leaks | You know your monthly profit |
+| **5. Leave** | `afk-money` | How much it must earn before it could replace your wage | You hit your number |
 
-`afk`, `afk-check`, `afk-first` and `afk-build` are built and still being tested. Until a planned skill is ready, `/afk` helps with that step itself, in a lighter way.
+All of these are still being tested. So far we've tried them on made-up requests, not with real people, and several didn't pass our own strictest tests. Tell us where they let you down.
+
+**If you installed this before:** `afk-first` is gone and `/afk` does that job now. Delete the `afk-first` folder from `~/.claude/skills`.
 
 Your progress is kept in one file, `afk.md`, in your own folder, so each step knows what the last one found. It will hold names of people you talked to, so keep it private.
 

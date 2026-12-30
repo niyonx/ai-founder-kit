@@ -15,17 +15,17 @@ Take the **first** row that isn't done. People like to jump to building or to lo
 
 | Stage | You are here | Done when | What to run |
 |---|---|---|---|
-| 1. Start | I don't have an idea | One problem, one kind of person | Idea help, below |
+| 1. Start | I don't have an idea | One problem, one kind of person | `afk-idea` |
 | 1. Start | I have an idea, not sure it's good | Real complaints and something people already pay for | `afk-check` |
-| 1. Start | The problem is real, nobody has paid me | 3 people paid for it done by hand | `afk-first` |
-| 2. Build | People paid, now I want to build it | One paying person uses it without help | `afk-build` |
-| 3. Get customers | It's built, only a few people use it | New strangers find it every week | Growth help, below |
-| 4. Run it | People pay, I don't know what I keep | Real monthly profit, 3 months written down | Money help, below |
-| 5. Leave | It makes money, can I quit? | A number and a rule for leaving | Quit help, below |
+| 1. Start | The problem is real, nobody has paid me | 3 people paid for it done by hand | First users help, below |
+| 2. Build | People paid, now I want to build it | One paying person uses it without help | `afk-build`, then `afk-price` |
+| 3. Get customers | It's built, only a few people use it | New strangers find it every week | `afk-found` for Google and ChatGPT, `afk-post` for posts and videos |
+| 4. Run it | People pay, I don't know what I keep | Real monthly profit, 3 months written down | `afk-money` |
+| 5. Leave | It makes money, can I quit? | A number and a rule for leaving | `afk-money` |
 
-For `afk-check`, `afk-first` and `afk-build`, start that skill now with what you know (it may be listed with `afk:` in front, such as `afk:afk-build`). Don't make them type a command. Don't do that skill's work from memory.
+For every `afk-` name in the table, start that skill now with what you know (it may be listed with `afk:` in front, such as `afk:afk-build`). Don't make them type a command. Don't do that skill's work from memory.
 
-Someone who has built already but has no paying users goes back to stage 1, not stage 3. Be kind about it: the thing they built is not wasted, it just hasn't been tested.
+Someone who has built already but has no paying users goes back to stage 1, not stage 3, and gets first users help. Be kind about it: the thing they built is not wasted, it just hasn't been tested.
 
 ## The scoreboard
 Once `afk.md` exists, show it once per reply, at the top, already updated with any news they brought:
@@ -44,13 +44,10 @@ Once `afk.md` exists, show it once per reply, at the top, already updated with a
 - Paid is one payment. Monthly profit is what's left after costs, in a month that has ended. Don't turn one sale into a monthly figure.
 - If a number went down or stood still, say so plainly, without blame.
 
-## Rows without their own skill yet
-Help directly, keep it to one sitting, and say this step is lighter than the others.
+## First users help
+Read `first-users.md` in this skill's folder and follow it.
 
-- **Idea.** Ask, one at a time: what part of your job do people complain about most? What do people ask you for help with? What have you paid for that still annoyed you? Offer 3 ideas, each one line: who, what goes wrong, what they do today. All three must come from their answers. Let them choose, then run `afk-check`.
-- **Growth.** Ask how each current user found it. Do more of that one thing for two weeks before trying another. If nobody knows, message the users and ask.
-- **Money.** List what came in last month, then every cost: tools, fees, refunds, ads, tax to set aside. Show the sum, what's left, and what's left per hour they worked. Name the one cost or price to change first.
-- **Quit.** Ask for monthly bills, savings, debt, people who depend on them, and what the business really paid them in each of the last 3 months after costs and tax. Work out how many months savings would cover the gap. Show the sum. Then help them write their own rule, such as "3 months in a row above my number". Say what isn't counted, like health cover or a work visa. This is arithmetic, not financial advice, and you don't tell them to quit.
+If growth is the problem and they can't choose between being found and posting, ask how each current user found it, and pick the one that already worked once.
 
 ## 3. Save it and end
 Update `afk.md` (create it if needed) **before** you write your reply, so your last message holds everything they need to see: ideas, sums, messages. Never just say it's in the file. Keep the file short, and never delete what they wrote:
